@@ -1,0 +1,19 @@
+{
+    "name": "ntenk/uebung-auto",
+    "description": "Vorbereitung",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Ntenk\\UebungAuto\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Noah Tenk",
+            "email": "ntenk@schueler.hakzell.at"
+        }
+    ],
+    "minimum-stability": "dev",
+    "require": {}
+}
